@@ -30,10 +30,9 @@ TrueMargin is engineered specifically for **item-level unit economics**.
 
 ## Privacy & Security
 
-- **Zero Telemetry:** No analytics scripts, no tracking pixels, zero external data storage.
-- **Local Execution:** DOM parsing and math calculations execute entirely within the client's browser context.
-
----
+* Zero Telemetry: No analytics scripts, no tracking pixels, no external data storage.
+* Local Execution: DOM parsing and math calculations execute entirely within the client's browser context.
+* One Network Request (Pro only): Activating a TrueMargin Pro license sends the license key and the product ID to Gumroad's license endpoint for verification, and repeats the check periodically. Nothing from your Etsy pages and none of your cost inputs is ever transmitted. Without a Pro license the extension makes no network requests at all. See [privacy.html](privacy.html).
 
 ## Installation
 
