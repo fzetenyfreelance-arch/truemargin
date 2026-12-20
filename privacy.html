@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — TrueMargin</title>
+    <meta
+      name="description"
+      content="TrueMargin privacy policy: no accounts, no servers, no analytics. Everything stays in your browser."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --surface: #f9fafb;
+        --ink: #111827;
+        --muted: #6b7280;
+        --line: #e5e7eb;
+        --accent: #0f172a;
+        --good: #15803d;
+        --good-bg: #dcfce7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1220;
+          --surface: #111a2e;
+          --ink: #e5e7eb;
+          --muted: #9ca3af;
+          --line: #1f2a44;
+          --accent: #e5e7eb;
+          --good: #4ade80;
+          --good-bg: #0f2a1b;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 48px 20px 80px;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 28px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #f1641e;
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 30px;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+      }
+
+      .updated {
+        margin: 0 0 32px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      h2 {
+        margin: 36px 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+
+      p,
+      ul {
+        margin: 0 0 14px;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      .callout {
+        margin: 0 0 32px;
+        padding: 16px 18px;
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--good);
+        border-radius: 10px;
+        background: var(--good-bg);
+        color: var(--ink);
+        font-size: 15px;
+      }
+
+      .callout strong {
+        color: var(--good);
+      }
+
+      code {
+        padding: 1px 5px;
+        border-radius: 5px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+      }
+
+      footer {
+        margin-top: 44px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+
+      a {
+        color: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand"><span class="dot"></span> TrueMargin</div>
+
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 7 December 2026</p>
+
+      <div class="callout">
+        <strong>The short version:</strong> TrueMargin does not collect, transmit, or store your
+        data anywhere except inside your own browser. No account, no server of ours, no analytics.
+        The one optional exception: if you buy TrueMargin Pro, your license key is checked with
+        Gumroad.
+      </div>
+
+      <h2>What the extension stores</h2>
+      <p>
+        The following is written to <code>chrome.storage.local</code>, which lives on your computer
+        and is readable only by this extension:
+      </p>
+      <ul>
+        <li>your default item cost and shipping cost, and the currency you entered them in</li>
+        <li>per-listing cost overrides, keyed by Etsy listing ID</li>
+        <li>
+          your Offsite Ads setting, shop registration country, and currency-conversion preference
+        </li>
+        <li>a flag recording that the introduction panel has been shown once</li>
+        <li>
+          if you use Pro: your license key, when it was last checked, and the discount you last
+          tried
+        </li>
+      </ul>
+      <p>
+        You can erase all of it at any time by removing the extension, or clear the per-listing
+        values with “Clear per-listing costs” in the extension popup.
+      </p>
+
+      <h2>What the extension reads</h2>
+      <p>
+        On <code>*.etsy.com</code> pages the content script reads the price, the buyer-paid
+        shipping, the displayed currency, the quantity selector and — on your sold-orders page —
+        the order totals already shown on screen. This data is used to compute the figures in the
+        badge and stays in the page. It is never sent anywhere.
+      </p>
+
+      <h2>What the extension does not do</h2>
+      <ul>
+        <li>
+          No network requests, with one exception (below). The exchange rates and fee rates are
+          static constants compiled into the extension.
+        </li>
+        <li>No cookies, no tracking pixels, no fingerprinting, no advertising identifiers.</li>
+        <li>No access to your Etsy account, orders API, payment details, or personal information.</li>
+        <li>
+          No data sharing or selling — there is no data leaving your machine to share or sell.
+        </li>
+      </ul>
+
+      <h2>Pro license check (the only network request)</h2>
+      <p>
+        TrueMargin Pro is sold through Gumroad. When you paste your license key into the extension
+        popup and press Activate, the extension sends that key and TrueMargin’s product ID to Gumroad’s
+        license endpoint (<code>api.gumroad.com/v2/licenses/verify</code>) and stores the key
+        locally if Gumroad confirms it. After that, while you use TrueMargin, the extension repeats the check in the background when it is due (every 30 days for a one-time purchase, every 3 days for a monthly subscription), so a refunded purchase or an ended subscription stops working. Nothing else is sent: not your costs, not your
+        listings, not the pages you visit. Nothing from your Etsy pages is ever included.
+        Gumroad’s own privacy policy covers the purchase.
+      </p>
+      <p>If you never buy Pro, the extension makes no network requests at all.</p>
+
+      <h2>Permissions</h2>
+      <p>
+        The extension requests exactly one permission, <code>storage</code>, so it can remember
+        your costs between page loads. It runs only on <code>*://*.etsy.com/*</code>.
+      </p>
+
+      <h2>Not financial advice</h2>
+      <p>
+        TrueMargin performs arithmetic on Etsy’s published fee schedule. The figures are estimates
+        for your own planning. They are not accounting, tax, or financial advice, and they may
+        differ from what Etsy actually charges you.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        Version 1.3.0 added the optional Pro license check described above; this page was updated
+        before it shipped. Any further change will be made here first and described in the Chrome
+        Web Store release notes.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy:
+        <a href="mailto:gaplaster3600@gmail.com">gaplaster3600@gmail.com</a>
+      </p>
+      <p>
+        Something looks wrong in the extension?
+        <a href="https://forms.gle/CjH57BbdGzHxeuXJ9">Report it here</a> — no email address
+        required.
+      </p>
+
+      <footer>
+        TrueMargin is an independent tool. It is not affiliated with, endorsed by, or sponsored by
+        Etsy, Inc. “Etsy” is a trademark of Etsy, Inc., used here only to describe what the
+        extension works with.
+      </footer>
+    </main>
+  </body>
+</html>
